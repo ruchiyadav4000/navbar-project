@@ -1,0 +1,241 @@
+body{
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+header{
+    display: flex;
+    margin:0px;
+    padding:0px;
+    height:70px;
+}
+.left{
+/* border: 2px solid red; */
+margin: 2px 10px;
+padding: 2px 10px;
+filter: invert(100%);
+}
+.left img{
+    width: 150px;
+    margin-top: 15px;
+    justify-content: center;
+    height: 38px;
+}
+
+.mid{
+/* border: 2px solid red; */
+margin: 2px 3px;
+padding: 2px 25px;
+width:600px;
+margin: auto;
+display:block;
+}
+.mid2{
+    /* border: 2px solid red; */
+    margin: 2px 2px;
+    padding: 2px 20px;
+    width:100px;
+    margin: auto;
+    display:block;
+    }
+.mid2 img{
+    margin-top:15px;
+    padding: 0px;
+    width:25px;
+    height: 20px;  
+}  
+.mid2 button{
+ margin-top:0px;
+font-size: 13px;
+border-radius: 8px;
+justify-content: center;
+}  
+.right{
+    margin: 0px;
+    padding: 0px;
+    margin-right:10px ;
+    /* border: 2px solid red; */
+} 
+.right img{
+    margin-top:17px;
+    padding: 0px;
+    width:35px;
+    height: 35px;
+}
+.right button{
+    width: 55px;
+    height: 35px;
+}
+.navvar li{
+    display: inline-block;
+    overflow:none;
+    clear: both;
+}
+
+
+.navvar li a{
+text-decoration:none;
+margin: 2px 5px;
+font-size:1.23rem ;
+color: black;
+padding:  0px 5px;
+}
+.navvar li a:hover,.navvar li a.active{
+        text-decoration: underline;
+        color: gray;
+        clear: both;
+}
+
+h1{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 2.79rem;
+    margin: 15px 40px;
+}
+
+
+.button1{
+   color: white;
+   background-color: black; 
+   border-radius: 25px;
+   font-size: 20px;
+   margin: 2px;
+   padding: 7px;
+   margin: 15px 40px;
+ }
+ .button1:hover{
+    background-color: rgb(98, 28, 28); 
+ }
+
+ #one{
+height: 1000px;
+ }
+ #second{
+height: 900px;
+margin-top:40px;
+
+ }
+.img1 p{
+    float: right;
+    margin-top: 0px;
+}
+
+.img1 img{
+    width:1400px;
+    height:700px;
+    margin: 40px 40px;
+
+}
+p{
+    margin: 5px 40px;
+
+
+}
+.second1{
+/* border: 2px solid red; */
+height:800px;
+
+}
+.second1 a{
+    margin: 40px; 
+    margin-top: 80px;
+}
+.second2{
+    /* display: flex; */
+    margin: 8px 23px;
+    padding: 23px;
+}
+
+
+.second3{
+    /* display: flex; */
+    margin: 8px 30px;
+    padding: 23px;
+}
+
+#dusra{
+    display: flex;
+}
+#dusra li{
+    margin: 45px;
+}
+#three{
+    height: 600px;
+    margin-top:48px; 
+}
+.three1{
+    display: flex;
+}
+.three1 a{
+    margin: 5px 40px;
+}
+.three1 img{
+    height: 400px;
+    width: 1000px;
+    margin: 40px 40px;
+    width: 800px;
+}
+.three12 p{
+    float: right;
+}
+#join{
+    height: 400px;
+
+}
+#join::before{
+    content: "";
+    position: absolute;
+    height: 600px;
+    width:100%;
+    top:0 px;
+    left:0 px;
+    z-index:-1;
+    display: block;
+    opacity: 0.56;
+  background: url("istockphoto.jpg") no-repeat center center/cover;
+}
+#join h1{
+    margin-top:0px;
+    text-align: center;
+
+}
+#join button{
+    background-color: black;
+    font-size: 2.2rem;
+    margin-top: 45px;
+    justify-content: center;
+    text-align: center;
+    border-radius: 150px;
+    height: 200px;
+    margin: auto;
+    width: 230px;
+    display: block;
+    color: aliceblue;
+}
+#join button:hover{
+    text-decoration: underline;
+    color: gray;
+    clear: both;
+}
+#footer{
+    background-color: black;
+    color: white; 
+    margin: 0px 0px; 
+    padding: 12px 40px;
+}
+.foot{
+    display:flex;
+    margin:auto;
+    padding: 12px 40px;
+}
+.foot h2{
+    margin:5px 40px;
+}
+.foot button{
+    border-radius: 34px;
+    font-size: 18px;
+    margin-left: 69px;
+    margin-top: 10px;
+
+}
+.foot p{
+    font-size: larger;
+}
+
